@@ -1,0 +1,1 @@
+## This repo contains all the notes I made while I was preparing for my solutions architect assicate exam
